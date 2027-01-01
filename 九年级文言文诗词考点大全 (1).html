@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九年级文言文诗词考点大全</title>
+<!--
+本页规范：
+1. 页面任务=考点整理：把九年级 16 篇必考文言文与诗词曲的常考知识点，按统一模块（常识—背景—字词—名句—主旨—手法—问答）整理成可扫读的复习总页。
+2. 阅读问题=读者（备考学生/家长）能否按篇目快速定位并掌握每篇的必背必会考点。
+3. 视觉风格=古籍纸墨：米纸底色托墨色正文，朱批红作批注强调，黛青作次级标注；情绪沉稳，便于长时间阅读。
+4. 视觉锚点=编号模块（词条/清单扫读形态，全页统一），顶部锚点导航承担 16 篇之间的切换，开场用岳阳楼真图立题。
+5. 配色推演=大底取纸墨材料的浅淡化（米纸 #f8f4ec），墨色 #2c2a24 作正文；朱批红 #9e3b2c 用于编号、栏头等小面积结构位，黛青 #2f5d62 用于篇目朝代标签；--soft #efe8da 托词条与表头，--line #ddd4c2 走细线。不是任何品牌色板复刻。
+6. 本页版式=编号模块（词条/清单扫读）+ 细线词条（字词）+ 问句标题段（常考问答）+ 顶部锚点导航。
+7. 栏目标=文言考点 · 九年级全册
+8. 开场媒介=真图单图：岳阳楼实景，本册第一篇《岳阳楼记》的作记缘起；图失败时降级为无图布局，正文仍完整。
+9. 图下主张=岳阳楼今貌：本册第一篇《岳阳楼记》的作记缘起，整套考点从它开始。
+10. 本页附属=页末限制句（释义以教材通行注释为准），挂在文末。
+11. 首屏冒险=开场真图与锚点导航的扫读密度。
+12. 示意角色=实物（岳阳楼）写真图；其余为文字与词条，不画装饰图。
+-->
+<style>
+  :root {
+    --bg: #f8f4ec;
+    --soft: #efe8da;
+    --ink: #2c2a24;
+    --ink-soft: #6e6a5e;
+    --line: #ddd4c2;
+    --accent: #9e3b2c;
+    --accent-2: #2f5d62;
+    --warn: #b0642a;
+    --good: #3e7a4e;
+    color-scheme: light;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { background-color: var(--bg); }
+  body {
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    font-size: 16px;
+    line-height: 1.75;
+  }
+  .page { max-width: 680px; margin: 0 auto; padding: 32px 22px 56px; }
+
+  .kicker { font-size: 13px; color: var(--accent); letter-spacing: 0.12em; margin-bottom: 6px; }
+  h1 {
+    font-family: "Songti SC", "STSong", "SimSun", serif;
+    font-size: 30px; line-height: 1.3; font-weight: 700;
+  }
+
+  .hero { margin-top: 18px; }
+  .hero-media { text-align: center; }
+  .hero-media img {
+    display: block; width: auto; max-width: 100%; height: auto;
+    max-height: 420px; max-height: min(50svh, 420px);
+    margin-inline: auto; object-fit: contain; border-radius: 4px;
+  }
+  .hero figcaption { font-size: 13px; color: var(--ink-soft); margin-top: 8px; }
+
+  /* 锚点导航 */
+  .nav {
+    position: sticky; top: 0; z-index: 5;
+    background: var(--bg);
+    display: flex; gap: 8px; overflow-x: auto;
+    padding: 10px 0; margin-top: 20px;
+    border-bottom: 1px solid var(--line);
+    -webkit-overflow-scrolling: touch;
+  }
+  .nav a {
+    flex: none; font-size: 13px; color: var(--ink-soft);
+    text-decoration: none; padding: 4px 10px;
+    background: var(--soft); border-radius: 3px;
+  }
+  .nav a:focus-visible { outline: 2px solid var(--accent); }
+
+  /* 编号模块 */
+  .mod { margin-top: 56px; scroll-margin-top: 64px; }
+  .mod-head { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .mod-no {
+    flex: none; background: var(--soft); color: var(--accent);
+    font-size: 13px; font-weight: 600; padding: 2px 8px; border-radius: 3px;
+  }
+  .mod h2 {
+    font-family: "Songti SC", "STSong", "SimSun", serif;
+    font-size: 24px; font-weight: 700;
+  }
+  .mod-tag { font-size: 13px; color: var(--accent-2); }
+  .mod > p, .blk p { margin-top: 12px; }
+
+  /* 小栏头 */
+  .blk-l {
+    font-size: 13px; font-weight: 600; color: var(--accent);
+    letter-spacing: 0.08em; margin-top: 16px;
+  }
+
+  /* 细线词条 */
+  .terms { margin-top: 8px; }
+  .term-item { padding: 8px 0; border-bottom: 1px solid var(--line); }
+  .term-item:last-child { border-bottom: none; }
+  .term-item dt { font-weight: 700; font-size: 15px; }
+  .term-item dd { margin-top: 2px; }
+  .term-item dd .zh, p .zh, .qa p .zh { color: var(--accent); font-weight: 600; }
+
+  /* 默写易错字 */
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .chip {
+    background: var(--soft); border: 1px solid var(--line);
+    border-radius: 3px; padding: 2px 10px; font-size: 15px;
+  }
+
+  /* 问句标题段 */
+  .qa { margin-top: 8px; }
+  .qa h3 { font-size: 16px; font-weight: 700; margin-top: 12px; }
+  .qa p { margin-top: 4px; }
+
+  .limit { margin-top: 56px; font-size: 13px; color: var(--ink-soft); }
+</style>
+</head>
+<body data-visualization-style="knowledge-technology">
+<div class="page">
+
+  <header>
+    <p class="kicker">文言考点 · 九年级全册</p>
+    <h1>九年级文言文诗词考点大全</h1>
+  </header>
+
+  <figure class="hero" data-image-unit data-image-state="available">
+    <div class="hero-media" data-image-region>
+      <img src="https://mdn.alipayobjects.com/emerald/afts/img/NvnST6TeduIAAAAAAAAAAAAAcxjvAQBr/original" alt="岳阳楼与洞庭湖实景" fetchpriority="high">
+    </div>
+    <figcaption>岳阳楼今貌：本册第一篇《岳阳楼记》的作记缘起，整套考点从它开始。</figcaption>
+  </figure>
+
+  <nav class="nav" aria-label="篇目导航">
+    <a href="#p01">岳阳楼记</a><a href="#p02">湖心亭看雪</a><a href="#p03">十五从军征</a><a href="#p04">白雪歌</a><a href="#p05">南乡子</a><a href="#p06">过零丁洋</a><a href="#p07">潼关怀古</a><a href="#p08">曹刿论战</a><a href="#p09">邹忌讽齐王</a><a href="#p10">出师表</a><a href="#p11">渔家傲</a><a href="#p12">江城子</a><a href="#p13">行路难</a><a href="#p14">酬乐天</a><a href="#p15">水调歌头</a><a href="#p16">无题</a>
+  </nav>
+
+  <!-- 01 岳阳楼记 -->
+  <section class="mod" id="p01">
+    <div class="mod-head"><span class="mod-no">01</span><h2>岳阳楼记</h2><span class="mod-tag">范仲淹 · 北宋</span></div>
+    <div class="blk">
+      <p class="blk-l">文学常识</p>
+      <p>范仲淹，字<span class="zh">希文</span>，谥号"文正"，北宋政治家、文学家，著有《范文正公集》。文体为"记"，本文名为记楼，实为<span class="zh">借题发挥</span>的议论性散文。</p>
+      <p class="blk-l">写作背景</p>
+      <p>庆历六年（1046），范仲淹被贬邓州，应好友滕子京之请、看图作记（<span class="zh">并未亲登岳阳楼</span>），既劝勉友人，也自勉明志。</p>
+      <p class="blk-l">重点字词</p>
+      <dl class="terms">
+        <div class="term-item"><dt>通假字</dt><dd>"属"同"嘱"（嘱托）；"具"同"俱"（全、皆）。</dd></div>
+        <div class="term-item"><dt>古今异义</dt><dd>微（没有）、去（离开）、国（国都）、作文（写文章）、薄（迫近）、景（日光）、集（栖止）、尝（曾经）、或（有时）、开（放晴）、是（这）、退（退隐）。</dd></div>
+        <div class="term-item"><dt>一词多义</dt><dd>观：看／景象；极：至、到达／到极点；或：有时／或许；以：来／因为；之：代词／"的"／定语后置标志。</dd></div>
+        <div class="term-item"><dt>词类活用</dt><dd>北、南（名词作状语）；守（名词作动词）；废（动词作名词）；先、后（意动用法）。</dd></div>
+      </dl>
+      <p class="blk-l">名句与默写</p>
+      <p>"不以物喜，不以己悲"（互文）；"先天下之忧而忧，后天下之乐而乐"（主旨句）；"微斯人，吾谁与归"（宾语前置）。易错字：</p>
+      <div class="chips"><span class="chip">谪守</span><span class="chip">霪雨霏霏</span><span class="chip">樯倾楫摧</span><span class="chip">薄暮冥冥</span><span class="chip">岸芷汀兰</span><span class="chip">静影沉璧</span><span class="chip">宠辱偕忘</span><span class="chip">浩浩汤汤</span><span class="chip">忧谗畏讥</span></div>
+      <p class="blk-l">主旨情感</p>
+      <p>迁客骚人"以物喜、以己悲"，与古仁人"不以物喜，不以己悲"形成<span class="zh">对比</span>；作者肯定古仁人忧国忧民、先忧后乐的抱负，"微斯人，吾谁与归"兼含劝勉与自勉。</p>
+      <p class="blk-l">写作手法</p>
+      <p>骈散结合、借景抒情、对比、互文；略写楼、详写景，重点在借景言志。</p>
+      <div class="qa">
+        <p class="blk-l">常考问答</p>
+        <h3>"衔""吞"妙在哪里？</h3>
+        <p>拟人手法，写出洞庭湖吞吐山河的浩瀚气势，使静态湖水富有生命力。</p>
+        <h3>为何大写洞庭湖？</h3>
+        <p>由景引出览物之情，为下文议论作铺垫，体现"由景入情、由情入理"。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 湖心亭看雪 -->
+  <section class="mod" id="p02">
+    <div class="mod-head"><span class="mod-no">02</span><h2>湖心亭看雪</h2><span class="mod-tag">张岱 · 明末清初</span></div>
+    <div class="blk">
+      <p class="blk-l">文学常识</p>
+      <p>张岱，字宗子，号陶庵，明末清初文学家。本文选自<span class="zh">《陶庵梦忆》</span>，是一篇回忆往昔的小品文。</p>
+      <p class="blk-l">写作背景</p>
+      <p>明亡后追忆西湖雪夜独往湖心亭看雪的往事，字里行间含<span class="zh">故国之思</span>。</p>
+      <p class="blk-l">重点字词</p>
+      <dl class="terms">
+        <div class="term-item"><dt>古今异义</dt><dd>是（"是日更定"，这）；更（"更定"，古代夜间计时单位）；白（"三大白"，古人罚酒用的酒杯）；拏（撑、划船）。</dd></div>
+        <div class="term-item"><dt>一词多义</dt><dd>一：上下一白（全）／长堤一痕（一道）；更：是日更定（计时单位）／焉得更有此人（还）。</dd></div>
+        <div class="term-item"><dt>重要释义</dt><dd>雾凇沆砀：冰花周围白气弥漫；焉得更有此人：哪还能有这样的人。</dd></div>
+      </dl>
+      <p class="blk-l">名句与默写</p>
+      <p>"雾凇沆砀，天与云与山与水，上下一白""惟长堤一痕、湖心亭一点、与余舟一芥、舟中人两三粒而已"。易错字：</p>
+      <div class="chips"><span class="chip">拏</span><span class="chip">毳衣</span><span class="chip">雾凇沆砀</span><span class="chip">铺毡对坐</span><span class="chip">烧酒炉</span></div>
+      <p class="blk-l">主旨情感</p>
+      <p>雪夜独往，写出作者<span class="zh">超凡脱俗的雅趣</span>与孤高自赏的情怀，寄托故国之思。</p>
+      <p class="blk-l">写作手法</p>
+      <p><span class="zh">白描</span>手法；"痕、点、芥、粒"等数量词的巧妙运用；以舟子"痴"字点睛，正话反说、侧面烘托。</p>
+      <div class="qa">
+        <p class="blk-l">常考问答</p>
+        <h3>"一痕、一点、一芥、两三粒"有何妙处？</h3>
+        <p>由远及近、由大到小，写出雪后天地苍茫、景物朦胧渺小，人与自然浑然一体，人如沧海一粟。</p>
+        <h3>舟子说"痴"，如何理解？</h3>
+        <p>舟子眼中的"痴"，恰是作者痴迷于天人合一的山水之乐、痴迷于世俗之外的雅情雅致，是正话反说。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 十五从军征 -->
+  <section class="mod" id="p03">
+    <div class="mod-head"><span class="mod-no">03</span><h2>十五从军征</h2><span class="mod-tag">汉乐府 · 乐府诗</span></div>
+    <div class="blk">
+      <p class="blk-l">文学常识</p>
+      <p>汉乐府民歌，选自<span class="zh">《乐府诗集》</span>。乐府是古代掌管音乐的机构，后指其采集的民歌。</p>
+      <p class="blk-l">重点字词</p>
+      <dl class="terms">
+        <div class="term-item"><dt>重要释义</dt><dd>冢（坟墓）、狗窦（狗洞）、雉（野鸡）、舂（捣米）、葵（葵菜）、贻（送给）、累累（连缀成堆的样子）。</dd></div>
+      </dl>
+      <p class="blk-l">名句与默写</p>
+      <p>"十五从军征，八十始得归""羹饭一时熟，不知贻阿谁""出门东向看，泪落沾我衣"。易错字：</p>
+      <div class="chips"><span class="chip">冢累累</span><span class="chip">狗窦</span><span class="chip">雉</span><span class="chip">舂谷</span><span class="chip">采葵持作羹</span><span class="chip">沾我衣</span></div>
+      <p class="blk-l">主旨情感</p>
+      <p>借一位老兵十五从军、八十归乡却家破人亡的遭遇，揭露<span class="zh">封建兵役制度的残酷</span>，反映劳动人民的深重苦难。</p>
+      <p class="blk-l">写作手法</p>
+      <p>白描与<span class="zh">细节描写</span>（"舂谷持作饭，采葵持作羹"）；以哀景写哀情；结尾以动作细节收束，悲凉不尽。</p>
+      <div class="qa">
+        <p class="blk-l">常考问答</p>
+        <h3>全诗以"泪落沾我衣"作结有何作用？</h3>
+        <p>以无声的动作细节收束全诗，把悲愤推向高潮又戛然而止，余味无穷，深化了控诉兵役制度的主旨。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 白雪歌送武判官归京 -->
+  <section class="mod" id="p04">
+    <div class="mod-head"><span class="mod-no">04</span><h2>白雪歌送武判官归京</h2><span class="mod-tag">岑参 · 唐 · 边塞诗</span></div>
+    <div class="blk">
+      <p class="blk-l">文学常识</p>
+      <p>岑参，唐代<span class="zh">边塞诗人</span>，与高适并称"高岑"。这是一首边塞送别诗。</p>
+      <p class="blk-l">名句与默写</p>
+      <p>"忽如一夜春风来，千树万树梨花开"（咏雪千古名句）；"瀚海阑干百丈冰，愁云惨淡万里凝"；"山回路转不见君，雪上空留马行处"。易错字：</p>
+      <div class="chips"><span class="chip">狐裘</span><span class="chip">锦衾薄</span><span class="chip">瀚海阑干</span><span class="chip">风掣红旗冻不翻</span><span class="chip">中军置酒</span></div>
+      <p class="blk-l">主旨情感</p>
+      <p>描绘边塞奇异壮丽的雪景与苦寒，抒发对友人的<span class="zh">依依惜别</span>之情和边塞将士的豪迈气概。</p>
+      <p class="blk-l">写作手法</p>
+      <p>以<span class="zh">春花喻冬雪</span>的比喻；夸张；侧面描写（"狐裘不暖"写冷）；结尾"雪上空留马行处"以景结情，含蓄隽永。</p>
+      <div class="qa">
+        <p class="blk-l">常考问答</p>
+        <h3>"忽如一夜春风来，千树万树梨花开"为何成为名句？</h3>
+        <p>以春天梨花盛开比喻雪压枝头，把苦寒的雪景写得明媚浪漫，想象奇特，充满惊喜与豪情。</p>
+        <h3>结尾"雪上空留马行处"妙在哪里？</h3>
+        <p>以景结情：目送友人远去，只余雪上马蹄印迹，惜别之情尽在不言中，含蓄深沉。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 南乡子·登京口北固亭有怀 -->
+  <section class="mod" id="p05">
+    <div class="mod-head"><span class="mod-no">05</span><h2>南乡子·登京口北固亭有怀</h2><span class="mod-tag">辛弃疾 · 南宋 · 词</span></div>
+    <div class="blk">
+      <p class="blk-l">文学常识</p>
+      <p>辛弃疾，字<span class="zh">幼安</span>，号稼轩，南宋豪放派词人，与苏轼并称"苏辛"。"南乡子"是<span class="zh">词牌名</span>。</p>
+      <p class="blk-l">名句与默写</p>
+      <p>"天下英雄谁敌手？曹刘。生子当如孙仲谋。"易错字：</p>
+      <div class="chips"><span class="chip">南乡子</span><span class="chip">神州</span><span class="chip">兜鍪</span><span class="chip">仲谋</span></div>
+      <p class="blk-l">用典</p>
+      <p>"生子当如孙仲谋"化用<span class="zh">曹操</span>的话，借曹对孙权的赞叹，暗含对南宋朝廷的讽刺。</p>
+      <p class="blk-l">主旨情感</p>
+      <p>借赞颂孙权年少有为、敢于抗衡曹刘，讽刺南宋统治者<span class="zh">苟且偷安</span>，抒发渴望收复中原而壮志难酬的愤懑。</p>
+      <p class="blk-l">写作手法</p>
+      <p>用典、设问（三问三答层层递进）、借古讽今。</p>
+      <div class="qa">
+        <p class="blk-l">常考问答</p>
+        <h3>为何反复咏叹孙权？</h3>
+        <p>孙权据守江东、抗衡曹刘而不屈，正反衬南宋统治者懦弱苟安；借古讽今，寄托报国无门的感慨。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 过零丁洋 -->
+  <section class="mod" id="p06">
+    <div class="mod-head"><span class="mod-no">06</span><h2>过零丁洋</h2><span class="mod-tag">文天祥 · 南宋 · 诗</span></div>
+    <div class="blk">
+      <p class="blk-l">文学常识</p>
+      <p>文天祥，号<span class="zh">文山</span>，南宋政治家、诗人，抗元名臣、民族英雄。</p>
+      <p class="blk-l">写作背景</p>
+      <p>兵败被俘后，元军押解经过零丁洋时所作，面对威逼利诱，以诗明志。</p>
+      <p class="blk-l">名句与默写</p>
+      <p>"人生自古谁无死？留取丹心照汗青"（主旨句）；"山河破碎风飘絮，身世浮沉雨打萍"；"惶恐滩头说惶恐，零丁洋里叹零丁"。易错字：</p>
+      <div class="chips"><span class="chip">寥落</span><span class="chip">干戈</span><span class="chip">飘絮</span><span class="chip">惶恐滩</span><span class="chip">汗青</span></div>
+      <p class="blk-l">主旨情感</p>
+      <p>概括国破家亡的惨痛与自身坎坷，表达<span class="zh">舍生取义</span>、视死如归的民族气节。</p>
+      <p class="blk-l">写作手法</p>
+      <p>比喻（风飘絮、雨打萍喻国势与身世）；<span class="zh">双关</span>（"惶恐""零丁"既是地名又写心境）；借景抒情与直抒胸臆结合。</p>
+      <div class="qa">
+        <p class="blk-l">常考问答</p>
+        <h3>"惶恐滩头说惶恐，零丁洋里叹零丁"妙在哪里？</h3>
+        <p>巧用地名作双关：惶恐滩兵败的惶恐、零丁洋被俘的孤苦，地名与心境交融，写尽国破家亡之痛。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 山坡羊·潼关怀古 -->
+  <section class="mod" id="p07">
+    <div class="mod-head"><span class="mod-no">07</span><h2>山坡羊·潼关怀古</h2><span class="mod-tag">张养浩 · 元 · 散曲</span></div>
+    <div class="blk">
+      <p class="blk-l">文学常识</p>
+      <p>张养浩，元代<span class="zh">散曲</span>家。"山坡羊"是<span class="zh">曲牌名</span>，"潼关怀古"是题目。</p>
+      <p class="blk-l">名句与默写</p>
+      <p>"兴，百姓苦；亡，百姓苦"（主旨句，点睛之笔）；"峰峦如聚，波涛如怒，山河表里潼关路"。易错字：</p>
+      <div class="chips"><span class="chip">峰峦如聚</span><span class="chip">踌躇</span><span class="chip">宫阙万间</span><span class="chip">做了土</span></div>
+      <p class="blk-l">主旨情感</p>
+      <p>凭吊潼关古迹，指出无论王朝兴还是亡，受苦的都是百姓，批判封建统治，<span class="zh">同情人民疾苦</span>，境界超越一般怀古之作。</p>
+      <p class="blk-l">写作手法</p>
+      <p>借古讽今；写景、怀古、议论层层推进；"聚""怒"拟人写山河气势；结尾议论点睛。</p>
+      <div class="qa">
+        <p class="blk-l">常考问答</p>
+        <h3>如何理解"兴，百姓苦；亡，百姓苦"？</h3>
+        <p>王朝兴起大兴土木，百姓受苦；王朝灭亡战乱流离，百姓同样受苦——一针见血道出封建时代百姓的共同命运。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 08 曹刿论战 -->
+  <section class="mod" id="p08">
+    <div class="mod-head"><span class="mod-no">08</span><h2>曹刿论战</h2><span class="mod-tag">《左传》 · 春秋</span></div>
+    <div class="blk">
+      <p class="blk-l">文学常识</p>
+      <p>《左传》相传为春秋时期<span class="zh">左丘明</span>所作，是我国第一部编年体史书。所记为长勺之战，是以弱胜强的著名战例。</p>
+      <p class="blk-l">重点字词</p>
+      <dl class="terms">
+        <div class="term-item"><dt>通假字</dt><dd>"小惠未徧"，"徧"同"遍"，遍及、普遍。</dd></div>
+        <div class="term-item"><dt>古今异义</dt><dd>牺牲（祭祀用的牲畜）、狱（案件）、可以（可以凭借）、鄙（目光短浅）、虽（即使）、再（第二次）、情（实情）、忠（尽力做好分内的事）。</dd></div>
+        <div class="term-item"><dt>一词多义</dt><dd>故：原因／所以；以：凭借／把／按照；之：这件事／音节助词。</dd></div>
+        <div class="term-item"><dt>词类活用</dt><dd>神弗福也（福：赐福，名词作动词）；公将鼓之（鼓：击鼓）；又何间焉（间：参与）。</dd></div>
+      </dl>
+      <p class="blk-l">名句与默写</p>
+      <p>"一鼓作气，再而衰，三而竭""小大之狱，虽不能察，必以情""吾视其辙乱，望其旗靡"。易错字：</p>
+      <div class="chips"><span class="chip">曹刿</span><span class="chip">小惠未徧</span><span class="chip">玉帛</span><span class="chip">辙乱旗靡</span><span class="chip">望其旗靡</span></div>
+      <p class="blk-l">主旨情感</p>
+      <p>通过战前"何以战"、战中"何时击鼓"、战后"何以胜"的问答，表现曹刿的<span class="zh">深谋远虑</span>，揭示<span class="zh">取信于民</span>、把握战机才能取胜的道理；鲁庄公的"鄙"反衬曹刿的"远谋"。</p>
+      <div class="qa">
+        <p class="blk-l">常考问答</p>
+        <h3>曹刿为何"齐人三鼓"后才出击？</h3>
+        <p>"彼竭我盈"：等齐军士气耗尽、我军士气正盛时出击，以弱胜强。</p>
+        <h3>为何"下视其辙，登轼而望之"？</h3>
+        <p>细察敌情、判断虚实，防齐军诈降埋伏（"惧有伏焉"），可见其谨慎周密。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 09 邹忌讽齐王纳谏 -->
+  <section class="mod" id="p09">
+    <div class="mod-head"><span class="mod-no">09</span><h2>邹忌讽齐王纳谏</h2><span class="mod-tag">《战国策》 · 西汉刘向编订</span></div>
+    <div class="blk">
+      <p class="blk-l">文学常识</p>
+      <p>选自《战国策》，西汉<span class="zh">刘向</span>整理编订，是一部国别体史书。"讽"：用委婉的话暗示、劝告。</p>
+      <p class="blk-l">重点字词</p>
+      <dl class="terms">
+        <div class="term-item"><dt>古今异义</dt><dd>修（长）、窥（照镜子）、地方（土地方圆）、再（两次）、私（偏爱）、暮（晚上）。</dd></div>
+        <div class="term-item"><dt>一词多义</dt><dd>朝：zhāo 早晨／cháo 朝廷／朝见；之：助词"的"／代词；孰：谁、比得上（"孰与"）。</dd></div>
+        <div class="term-item"><dt>词类活用</dt><dd>朝服衣冠（服：穿戴）；吾妻之美我者（美：意动，认为……美）；闻寡人之耳者（闻：使动，使……听到）。</dd></div>
+      </dl>
+      <p class="blk-l">名句与默写</p>
+      <p>"吾妻之美我者，私我也；妾之美我者，畏我也；客之美我者，欲有求于我也""群臣吏民，能面刺寡人之过者，受上赏"。易错字：</p>
+      <div class="chips"><span class="chip">昳丽</span><span class="chip">朝服衣冠</span><span class="chip">窥镜</span><span class="chip">期年</span><span class="chip">谤讥于市朝</span></div>
+      <p class="blk-l">主旨情感</p>
+      <p>邹忌由"三问三答"悟出"受蒙蔽"之理，以<span class="zh">设喻说理（类比）</span>委婉劝谏；齐王纳谏后"三赏""三变"，终"战胜于朝廷"，说明广开言路、修明政治的重要。</p>
+      <p class="blk-l">写作手法</p>
+      <p>设喻说理、类比推理；详略得当（详写三问三答与进谏，略写三赏三变）；排比增强气势。</p>
+      <div class="qa">
+        <p class="blk-l">常考问答</p>
+        <h3>邹忌的"讽谏"艺术高明在哪里？</h3>
+        <p>不直陈国事，而以自己"受蒙蔽"的家常小事设喻，由己及君、由家及国，委婉含蓄，使齐王易于接受。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10 出师表 -->
+  <section class="mod" id="p10">
+    <div class="mod-head"><span class="mod-no">10</span><h2>出师表</h2><span class="mod-tag">诸葛亮 · 三国</span></div>
+    <div class="blk">
+      <p class="blk-l">文学常识</p>
+      <p>诸葛亮，字<span class="zh">孔明</span>，号卧龙，三国蜀汉丞相。"表"是古代臣子向帝王<span class="zh">陈情言事</span>的一种文体。</p>
+      <p class="blk-l">重点字词</p>
+      <dl class="terms">
+        <div class="term-item"><dt>通假字</dt><dd>"裨补阙漏"，"阙"同"缺"；"尔来二十有一年矣"，"有"同"又"。</dd></div>
+        <div class="term-item"><dt>古今异义</dt><dd>开张（扩大）、痛恨（痛心遗憾）、卑鄙（身份低微、见识短浅）、感激（感动奋起）、涕零（眼泪落下）、由是（因此）。</dd></div>
+        <div class="term-item"><dt>词类活用</dt><dd>亲贤臣（亲：亲近）、远小人（远：疏远）、恢弘志士之气（恢弘：发扬扩大）。</dd></div>
+      </dl>
+      <p class="blk-l">名句与默写</p>
+      <p>"受任于败军之际，奉命于危难之间""亲贤臣，远小人，此先汉所以兴隆也""苟全性命于乱世，不求闻达于诸侯"。易错字：</p>
+      <div class="chips"><span class="chip">裨补阙漏</span><span class="chip">陟罚臧否</span><span class="chip">行阵和睦</span><span class="chip">夙夜忧叹</span><span class="chip">崩殂</span><span class="chip">咨诹</span></div>
+      <p class="blk-l">主旨情感</p>
+      <p>提出三条建议：<span class="zh">广开言路、严明赏罚、亲贤远佞（核心）</span>；追叙先帝知遇之恩，表明北定中原、兴复汉室的决心，全篇忠贞恳切。</p>
+      <div class="qa">
+        <p class="blk-l">常考问答</p>
+        <h3>诸葛亮为何先自叙身世？</h3>
+        <p>追述三顾茅庐与临危受命，感念先帝知遇之恩，表明忠心，也为提出建议、出师北伐作铺垫。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11 渔家傲·秋思 -->
+  <section class="mod" id="p11">
+    <div class="mod-head"><span class="mod-no">11</span><h2>渔家傲·秋思</h2><span class="mod-tag">范仲淹 · 北宋 · 词</span></div>
+    <div class="blk">
+      <p class="blk-l">文学常识</p>
+      <p>范仲淹（同《岳阳楼记》作者）。"渔家傲"是<span class="zh">词牌名</span>，作于西北边塞任上，是宋代较早的边塞词。</p>
+      <p class="blk-l">名句与默写</p>
+      <p>"浊酒一杯家万里，燕然未勒归无计""人不寐，将军白发征夫泪"。易错字：</p>
+      <div class="chips"><span class="chip">衡阳雁去</span><span class="chip">边声连角起</span><span class="chip">千嶂里</span><span class="chip">燕然未勒</span><span class="chip">羌管</span><span class="chip">征夫泪</span></div>
+      <p class="blk-l">用典</p>
+      <p>"燕然未勒"用<span class="zh">窦宪</span>大破匈奴、勒石燕然的典故，指战事未平、功业未成。</p>
+      <p class="blk-l">主旨情感</p>
+      <p>写塞下秋景的萧瑟与戍边生活的艰苦，抒发将士们<span class="zh">思乡与报国</span>的矛盾心理和忧国之情。</p>
+      <p class="blk-l">写作手法</p>
+      <p>借景抒情、情景交融；用典；"衡阳雁去"点明边地苦寒，"孤城闭"暗示敌强我弱的紧张局势。</p>
+      <div class="qa">
+        <p class="blk-l">常考问答</p>
+        <h3>"将军白发征夫泪"表达了什么？</h3>
+        <p>功业未成、归乡无计的悲愤与忧思，是戍边将士共同的复杂心境，含蓄深沉。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 12 江城子·密州出猎 -->
+  <section class="mod" id="p12">
+    <div class="mod-head"><span class="mod-no">12</span><h2>江城子·密州出猎</h2><span class="mod-tag">苏轼 · 北宋 · 词</span></div>
+    <div class="blk">
+      <p class="blk-l">文学常识</p>
+      <p>苏轼，字子瞻，号<span class="zh">东坡居士</span>，北宋文学家，豪放派代表。"江城子"是词牌名，作于密州任上，是其<span class="zh">豪放词</span>代表作之一。</p>
+      <p class="blk-l">名句与默写</p>
+      <p>"会挽雕弓如满月，西北望，射天狼""持节云中，何日遣冯唐"。易错字：</p>
+      <div class="chips"><span class="chip">锦帽貂裘</span><span class="chip">千骑卷平冈</span><span class="chip">酒酣胸胆尚开张</span><span class="chip">鬓微霜</span><span class="chip">遣冯唐</span><span class="chip">射天狼</span></div>
+      <p class="blk-l">用典</p>
+      <p>"亲射虎，看孙郎"用<span class="zh">孙权</span>射虎典故，自比少年英豪；"持节云中，何日遣冯唐"用<span class="zh">冯唐</span>持节赦魏尚的典故，盼朝廷重用；"天狼"以天狼星<span class="zh">代指西夏</span>（敌人）。</p>
+      <p class="blk-l">主旨情感</p>
+      <p>借出猎的豪壮场面，抒发杀敌报国、建功立业的<span class="zh">豪情壮志</span>，虽鬓已微霜仍壮心不已。</p>
+      <p class="blk-l">写作手法</p>
+      <p>用典；比喻（雕弓如满月）；一个"狂"字统领全词，塑造豪迈的太守形象。</p>
+      <div class="qa">
+        <p class="blk-l">常考问答</p>
+        <h3>如何理解全词的"狂"？</h3>
+        <p>左牵黄右擎苍、锦帽貂裘的出猎之狂，实为报国之狂：盼遣冯唐、挽弓射天狼，是建功立业的豪情。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 13 行路难（其一） -->
+  <section class="mod" id="p13">
+    <div class="mod-head"><span class="mod-no">13</span><h2>行路难（其一）</h2><span class="mod-tag">李白 · 唐 · 乐府诗</span></div>
+    <div class="blk">
+      <p class="blk-l">文学常识</p>
+      <p>李白，字<span class="zh">太白</span>，号青莲居士，唐代伟大诗人，被誉为"诗仙"，浪漫主义代表。</p>
+      <p class="blk-l">写作背景</p>
+      <p>天宝年间李白被"赐金放还"、离开长安时所作，"行路难"喻<span class="zh">仕途艰难</span>。</p>
+      <p class="blk-l">名句与默写</p>
+      <p>"长风破浪会有时，直挂云帆济沧海"（主旨句）；"欲渡黄河冰塞川，将登太行雪满山"。易错字：</p>
+      <div class="chips"><span class="chip">金樽清酒</span><span class="chip">玉盘珍羞</span><span class="chip">停杯投箸</span><span class="chip">济沧海</span></div>
+      <p class="blk-l">用典</p>
+      <p>"闲来垂钓碧溪上"用<span class="zh">吕尚（姜太公）</span>垂钓遇周文王之典；"忽复乘舟梦日边"用<span class="zh">伊尹</span>梦乘舟过日月之典，皆表达渴望被明主重用；"长风破浪"用宗悫"愿乘长风破万里浪"之语。</p>
+      <p class="blk-l">主旨情感</p>
+      <p>情感跌宕起伏：苦闷—希望—彷徨—豪迈，最终以"长风破浪"收束，表达<span class="zh">怀才不遇的愤懑</span>与<span class="zh">乐观自信</span>的进取精神。</p>
+      <p class="blk-l">写作手法</p>
+      <p>用典；象征（冰塞川、雪满山喻仕途受阻）；情感大起大落，节奏跌宕。</p>
+      <div class="qa">
+        <p class="blk-l">常考问答</p>
+        <h3>如何理解本诗情感的起伏？</h3>
+        <p>从"停杯投箸"的苦闷，到"乘舟梦日"的希望，再到"行路难"的叹息，最后以"济沧海"的豪情作结，展现诗人不向命运低头的自信。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 14 酬乐天扬州初逢席上见赠 -->
+  <section class="mod" id="p14">
+    <div class="mod-head"><span class="mod-no">14</span><h2>酬乐天扬州初逢席上见赠</h2><span class="mod-tag">刘禹锡 · 唐 · 诗</span></div>
+    <div class="blk">
+      <p class="blk-l">文学常识</p>
+      <p>刘禹锡，字<span class="zh">梦得</span>，唐代诗人，有"诗豪"之称。"酬"是<span class="zh">答谢、酬答</span>之意，"乐天"是白居易的字。</p>
+      <p class="blk-l">写作背景</p>
+      <p>唐敬宗宝历二年（826），刘禹锡被贬二十三年后返洛阳，途经扬州与白居易相逢，白居易赠诗，刘以此诗<span class="zh">酬答</span>。</p>
+      <p class="blk-l">名句与默写</p>
+      <p>"沉舟侧畔千帆过，病树前头万木春"（蕴含哲理的名句）；"巴山楚水凄凉地，二十三年弃置身"。易错字：</p>
+      <div class="chips"><span class="chip">凄凉地</span><span class="chip">烂柯人</span><span class="chip">侧畔</span><span class="chip">长精神</span></div>
+      <p class="blk-l">用典</p>
+      <p>"闻笛赋"用<span class="zh">向秀</span>作《思旧赋》之典，悼念故友；"烂柯人"用<span class="zh">王质</span>观棋烂柯之典，感叹岁月流逝、人事全非。</p>
+      <p class="blk-l">主旨情感</p>
+      <p>前四句写被贬的愤懑与物是人非的伤感，后四句转为<span class="zh">豁达乐观</span>：新事物必将取代旧事物，表达积极进取的人生态度。</p>
+      <p class="blk-l">写作手法</p>
+      <p>用典；比喻（沉舟、病树自喻，千帆、万木喻新事物）；对偶工整。</p>
+      <div class="qa">
+        <p class="blk-l">常考问答</p>
+        <h3>"沉舟侧畔千帆过，病树前头万木春"蕴含什么哲理？</h3>
+        <p>个人的失意沉沦挡不住时代前进：新事物必将取代旧事物，社会总在向前发展，应以乐观豁达的态度面对挫折。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 15 水调歌头 -->
+  <section class="mod" id="p15">
+    <div class="mod-head"><span class="mod-no">15</span><h2>水调歌头·明月几时有</h2><span class="mod-tag">苏轼 · 北宋 · 词</span></div>
+    <div class="blk">
+      <p class="blk-l">文学常识</p>
+      <p>"水调歌头"是<span class="zh">词牌名</span>，小序"丙辰中秋，兼怀子由"点明时间与写作缘由（子由即弟弟<span class="zh">苏辙</span>）。</p>
+      <p class="blk-l">写作背景</p>
+      <p>宋神宗熙宁九年（1076，丙辰年）中秋，苏轼在密州任上，政治失意又与弟弟多年未见，望月抒怀。</p>
+      <p class="blk-l">名句与默写</p>
+      <p>"但愿人长久，千里共婵娟"（主旨句）；"人有悲欢离合，月有阴晴圆缺，此事古难全"。易错字：</p>
+      <div class="chips"><span class="chip">宫阙</span><span class="chip">琼楼玉宇</span><span class="chip">不胜寒</span><span class="chip">低绮户</span><span class="chip">婵娟</span></div>
+      <p class="blk-l">主旨情感</p>
+      <p>由问天、问月到问人生：既有人间失意、出世入世的矛盾，又借月的阴晴圆缺悟出人事难全之理，最终以<span class="zh">旷达超脱</span>收束，表达对亲人的美好祝愿。</p>
+      <p class="blk-l">写作手法</p>
+      <p>借景抒情、想象奇特（天上宫阙）；把写景、叙事、议论、抒情融为一体；"婵娟"指月亮。</p>
+      <div class="qa">
+        <p class="blk-l">常考问答</p>
+        <h3>"但愿人长久，千里共婵娟"表达了什么？</h3>
+        <p>既然人事难全，就以美好祝愿作结：只愿亲人平安长久，虽相隔千里也能共赏明月——豁达中见深情。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 16 无题 -->
+  <section class="mod" id="p16">
+    <div class="mod-head"><span class="mod-no">16</span><h2>无题·相见时难别亦难</h2><span class="mod-tag">李商隐 · 唐 · 诗</span></div>
+    <div class="blk">
+      <p class="blk-l">文学常识</p>
+      <p>李商隐，字<span class="zh">义山</span>，号玉谿生，唐代诗人，与杜牧并称"小李杜"。"无题"是因不便明写而以之为题。</p>
+      <p class="blk-l">名句与默写</p>
+      <p>"春蚕到死丝方尽，蜡炬成灰泪始干"（千古名句）；"相见时难别亦难，东风无力百花残"。易错字：</p>
+      <div class="chips"><span class="chip">蜡炬</span><span class="chip">云鬓改</span><span class="chip">吟觉月光寒</span><span class="chip">蓬山</span><span class="chip">青鸟殷勤为探看</span></div>
+      <p class="blk-l">主旨情感</p>
+      <p>写离别之痛与别后刻骨的思念，表达<span class="zh">至死不渝的坚贞爱情</span>与执着深挚的情感。</p>
+      <p class="blk-l">写作手法</p>
+      <p>比喻与<span class="zh">双关</span>（"丝"谐"思"，春蚕、蜡炬喻生死不渝的思念）；以景衬情（"东风无力百花残"）；用典（"青鸟"为神话中的信使，代指传情之人）。</p>
+      <div class="qa">
+        <p class="blk-l">常考问答</p>
+        <h3>"春蚕到死丝方尽，蜡炬成灰泪始干"妙在哪里？</h3>
+        <p>以春蚕吐丝、蜡炬成灰作比，"丝"谐音"思"，双关巧妙；把至死方休的思念写得具体可感，成为咏叹坚贞的千古名句。</p>
+      </div>
+    </div>
+  </section>
+
+  <p class="limit">字词释义与背景以部编版教材通行注释为准，不同版本可能略有出入；本页为复习整理，不替代原文背诵。建议按"字词 → 名句 → 主旨问答"的顺序逐篇过关。</p>
+
+</div>
+</body>
+</html>
